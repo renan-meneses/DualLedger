@@ -1,0 +1,85 @@
+# ─────────────────────────────────────
+# .NET
+# ─────────────────────────────────────
+backend/**/bin/
+backend/**/obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.nupkg
+packages/
+*.cache
+*.dll
+*.exe
+*.pdb
+
+# Test results
+coverage/
+*.TestResults/
+*.trx
+
+# ─────────────────────────────────────
+# Node / Frontend
+# ─────────────────────────────────────
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/*.tsbuildinfo
+frontend/.vite/
+frontend/.tsbuildinfo
+
+# ─────────────────────────────────────
+# Environment / Secrets
+# ─────────────────────────────────────
+.env
+.env.local
+.env.*.local
+*.env
+appsettings.Local.json
+appsettings.*.Local.json
+
+# ─────────────────────────────────────
+# Docker
+# ─────────────────────────────────────
+.docker/
+docker-compose.override.yml
+docker-compose.override.yaml
+
+# ─────────────────────────────────────
+# IDE
+# ─────────────────────────────────────
+.idea/
+*.sln.iml
+.vscode/
+.vs/
+*.swp
+*.swo
+*~
+
+# ─────────────────────────────────────
+# OS
+# ─────────────────────────────────────
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+*.tmp
+*.temp
+
+# ─────────────────────────────────────
+# Deploy / K8s secrets (example files are fine)
+# ─────────────────────────────────────
+deploy/k8s/*.secret.yaml
+deploy/k8s/*-secrets.yaml
+
+# ─────────────────────────────────────
+# Arquivos de Arqutetura
+# ─────────────────────────────────────
+projeto-root/.gitignore
+projeto-root/agent-prompt-template.md
+projeto-root/AGENTS.md
+projeto-root/architecture-guidelines.md
+projeto-root/decision-matrix.md
+projeto-root/project-parameters.json
